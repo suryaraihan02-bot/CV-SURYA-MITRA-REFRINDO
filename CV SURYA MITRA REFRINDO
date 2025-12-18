@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV SURYA MITRA REFRINDO</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #1e88e5; color: #fff; padding: 20px; text-align: center; }
+    section { padding: 20px; }
+    .box { max-width: 900px; margin: auto; }
+    footer { background: #f4f4f4; text-align: center; padding: 15px; font-size: 14px; }
+    a { color: #1e88e5; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CV SURYA MITRA REFRINDO</h1>
+  <p>Spesialis Jasa Pembuatan & Perawatan Cold Storage</p>
+</header>
+
+<section>
+  <div class="box">
+    <h2>Tentang Kami</h2>
+    <p>
+      Kami adalah perusahaan yang bergerak di bidang jasa pembuatan dan perawatan Cold Storage. Kami melayani kebutuhan industri dengan tenaga profesional, pengerjaan rapi, serta solusi yang efisien dan terpercaya.
+    </p>
+
+    <h2>Layanan</h2>
+    <ul>
+      <li>Pembuatan Cold Storage</li>
+      <li>Perawatan & Servis Cold Storage</li>
+      <li>Perbaikan Sistem Pendingin</li>
+    </ul>
+
+    <h2>Kontak</h2>
+    <p>
+      📍 Alamat: Penjaringan, Jakarta, Indonesia<br />
+      📞 WhatsApp: +62 878-7589-3903<br />
+      📧 Email: suryaraihan02@gmail.com
+    </p>
+
+    <h2>Lokasi</h2>
+    <p>
+      <a href="https://www.google.com/maps" target="_blank">Lihat di Google Maps</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 CV SURYA MITRA REFRINDO</p>
+</footer>
+
+</body>
+</html>
